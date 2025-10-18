@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Learnify Pro</string>
+    <string name="slogan">Learn Something New Every Day</string>
+
+    <!-- Home Screen -->
+    <string name="hi_learner">Hi, Learner 👋</string>
+    <string name="todays_5_facts">Today’s Facts</string>
+    <string name="search">Search…</string>
+    <string name="learn_more">Learn More</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="quiz">Quiz</string>
+    <string name="favorites">Favorites</string>
+    <string name="progress">Progress</string>
+    <string name="about">About</string>
+
+    <!-- Fact Detail -->
+    <string name="fact_detail">Fact Detail</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="start_quiz">Start Related Quiz</string>
+
+    <!-- Titles -->
+    <string name="quiz_title">Quiz</string>
+    <string name="progress_title">Your Progress</string>
+    <string name="favorites_title">Your Favorites</string>
+    <string name="about_title">About Learnify Pro</string>
+
+    <!-- About Screen -->
+    <string name="user_name">User Name</string>
+    <string name="age">Age</string>
+    <string name="save">Save</string>
+    <string name="reset_all">Reset All Data</string>
+    <string name="all_data_cleared">All data has been cleared.</string>
+    <string name="reset_confirmation_title">Confirm Reset</string>
+    <string name="reset_confirmation_message">Are you sure you want to reset all your data? This action cannot be undone.</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="app_goal_title">Our Goal</string>
+    <string name="app_goal_text">To make learning a simple, accessible, and enjoyable part of your daily routine.</string>
+    <string name="how_it_works_title">How It Works</string>
+    <string name="how_it_works_text">- Explore daily facts on the Home screen.\n- Tap \"Learn More\" to earn points.\n- Test your knowledge with quizzes.\n- Save your favorite facts for later.</string>
+
+    <!-- Progress Screen -->
+    <string name="facts_learned">Facts Learned</string>
+    <string name="total_points">Total Points</string>
+
+</resources>

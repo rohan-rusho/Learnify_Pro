@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "title": "The Sun is 4.6 billion years old",
+    "category": "Science",
+    "description": "Our solar system's star, the Sun, is a middle-aged star, having formed approximately 4.6 billion years ago from the gravitational collapse of a giant interstellar cloud of gas and dust. Scientists estimate that it has enough nuclear fuel to stay in its current state for another 5 billion years. After that, it will swell into a red giant, engulfing the inner planets, before shedding its outer layers and leaving behind a dense core known as a white dwarf. Its energy, produced by nuclear fusion, is the primary source of light and heat for life on Earth."
+  },
+  {
+    "id": 2,
+    "title": "The first computer bug was a real moth",
+    "category": "Tech",
+    "description": "In 1947, operators of the Harvard Mark II computer found a moth stuck in a relay, impeding its operation. They carefully removed it and taped it into their logbook, noting, 'First actual case of bug being found.' While the term 'bug' was already used by engineers to describe a flaw, this was a uniquely literal example. This historical artifact is now preserved at the Smithsonian National Museum of American History, symbolizing the long-standing challenge of debugging in computer science."
+  },
+  {
+    "id": 3,
+    "title": "The Amazon Rainforest produces 20% of the world's oxygen",
+    "category": "Nature",
+    "description": "Often called the 'Lungs of our Planet,' the vast Amazon Rainforest plays a crucial role in regulating the Earth's climate. Through photosynthesis, its billions of trees absorb enormous amounts of carbon dioxide and release oxygen. While the 20% figure is a popular estimate, the net contribution is more complex, as the ecosystem consumes much of the oxygen it produces through respiration. Nevertheless, its role in global carbon cycling and biodiversity is undisputed, making its preservation critical."
+  },
+  {
+    "id": 4,
+    "title": "The Great Wall of China is not visible from the moon",
+    "category": "History",
+    "description": "It is a persistent and popular myth that the Great Wall of China is the only man-made structure visible from the moon. In reality, no single man-made object is visible from that distance. Even from low Earth orbit, the Wall is extremely difficult to spot, appearing no more prominent than a highway. The myth likely originated from early, romanticized ideas about space travel and the sheer scale of the Wall, but astronauts have repeatedly confirmed they cannot see it with the naked eye from the moon."
+  },
+  {
+    "id": 5,
+    "title": "A group of flamingos is called a 'flamboyance'",
+    "category": "Random",
+    "description": "Many animal groups have unique and often poetic collective nouns. For flamingos, the term is a 'flamboyance,' a fitting name for a flock of these vibrant, long-legged birds. These social birds live in large colonies and are known for their bright pink feathers, a color derived from carotenoid pigments in the algae and crustaceans they eat. Other interesting collective nouns include a 'murder' of crows, an 'ostentation' of peacocks, and a 'tower' of giraffes."
+  },
+  {
+    "id": 6,
+    "title": "Honey never spoils",
+    "category": "Science",
+    "description": "Archaeologists have found pots of honey in ancient Egyptian tombs that are thousands of years old and still perfectly edible. Honey's longevity is due to its unique chemical properties: it is a sugar with very low moisture content, which inhibits the growth of bacteria and other microorganisms. It's also highly acidic (with a pH between 3 and 4.5), another hostile environment for microbes. As long as it's kept sealed, it has an almost indefinite shelf life."
+  },
+  {
+    "id": 7,
+    "title": "The QWERTY keyboard was designed to slow typists down",
+    "category": "Tech",
+    "description": "The familiar QWERTY layout was not designed for speed. On early mechanical typewriters, fast typing on common letter pairs would cause the typebars to jam. Christopher Sholes, the inventor, arranged the keys to separate frequently used letter combinations, forcing typists to slow down and preventing the machine from jamming. Though modern computers don't have this mechanical limitation, the QWERTY layout has persisted due to its widespread adoption and the difficulty of retraining millions of users."
+  },
+  {
+    "id": 8,
+    "title": "Octopuses have three hearts",
+    "category": "Nature",
+    "description": "An octopus has a complex circulatory system with three hearts. One large, systemic heart circulates blood throughout the body, while two smaller branchial hearts pump blood through the gills, where it picks up oxygen. Interestingly, the systemic heart stops beating when the octopus swims, which is why they often prefer to crawl along the seabed—it's less exhausting. Their blood is also blue, as it uses a copper-based protein called hemocyanin to transport oxygen instead of the iron-based hemoglobin found in human blood."
+  },
+  {
+    "id": 9,
+    "title": "Cleopatra was not Egyptian",
+    "category": "History",
+    "description": "Although she was the last active ruler of the Ptolemaic Kingdom of Egypt, Cleopatra VII was of Greek descent. She belonged to the Ptolemaic dynasty, which was founded by Ptolemy I Soter, a Macedonian Greek general and companion of Alexander the Great. While her family lineage was not ethnically Egyptian, Cleopatra was the first ruler in her dynasty to learn the Egyptian language and embrace many of its customs, making her a beloved figure among her people."
+  },
+  {
+    "id": 10,
+    "title": "The Eiffel Tower can be 15 cm taller during the summer",
+    "category": "Random",
+    "description": "The Eiffel Tower is made of iron, which, like most metals, expands when heated. This phenomenon is called thermal expansion. On hot summer days, the sun heats up the iron structure, causing it to expand and increase in height by up to 15 centimeters (6 inches). In the winter, the cold causes the metal to contract, and the tower shrinks back to its normal height. The same principle affects large bridges and other metal structures."
+  },
+  {
+    "id": 11,
+    "title": "A single day on Venus is longer than its year",
+    "category": "Science",
+    "description": "Venus has an extremely slow and retrograde rotation. It takes about 243 Earth days for Venus to complete one rotation on its axis (a sidereal day). However, it only takes about 225 Earth days for it to complete one orbit around the Sun (a Venusian year). This makes its day longer than its year—a unique characteristic among the planets in our solar system. The slow rotation also contributes to its extreme surface temperatures and thick, toxic atmosphere."
+  },
+  {
+    "id": 12,
+    "title": "The World Wide Web and the Internet are not the same thing",
+    "category": "Tech",
+    "description": "The Internet is the vast, global network of interconnected computers—the hardware and infrastructure that allows for data exchange. The World Wide Web, on the other hand, is a system of information that operates on top of the Internet. It consists of web pages, documents, and other online content linked by hyperlinks and accessible via URLs. Think of the Internet as the roads and the Web as the shops and houses built along those roads."
+  },
+  {
+    "id": 13,
+    "title": "A blue whale's heart is the size of a small car",
+    "category": "Nature",
+    "description": "The blue whale is the largest animal on Earth, and its organs are proportionally massive. Its heart can weigh up to 400 pounds (180 kg) and is roughly the size of a Volkswagen Beetle. During a dive, its heart rate can drop to as low as two beats per minute. The aorta alone is so large that a human could swim through it. This powerful organ pumps an estimated 220 liters of blood with each beat."
+  },
+  {
+    "id": 14,
+    "title": "The shortest war in history lasted 38 minutes",
+    "category": "History",
+    "description": "The Anglo-Zanzibar War, fought on August 27, 1896, holds the record for the shortest war in recorded history. The conflict broke out after the Sultan of Zanzibar died and his successor, Khalid bin Barghash, took power without British approval. The British issued an ultimatum, and when it expired, they launched a naval bombardment of the Sultan's palace. The conflict lasted between 38 and 45 minutes before a surrender was declared, resulting in a swift British victory."
+  },
+  {
+    "id": 15,
+    "title": "Bananas are berries, but strawberries aren't",
+    "category": "Random",
+    "description": "In botanical terms, the classification of fruits can be surprising. A berry is defined as a fruit that develops from a single ovary and typically has a fleshy pericarp. By this definition, bananas, grapes, and even avocados qualify as berries. Strawberries, however, are 'aggregate fruits' because they develop from a flower with multiple ovaries. The small, seed-like specks on the outside of a strawberry are the actual fruits, each containing a seed."
+  }
+]

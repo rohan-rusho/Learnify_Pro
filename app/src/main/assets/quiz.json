@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "category": "Science",
+    "question": "How much longer is the Sun expected to stay in its current state?",
+    "options": ["1 billion years", "3 billion years", "5 billion years", "10 billion years"],
+    "answer": "5 billion years"
+  },
+  {
+    "id": 2,
+    "category": "Tech",
+    "question": "In what year was the first computer 'bug' (a real moth) found?",
+    "options": ["1942", "1947", "1951", "1955"],
+    "answer": "1947"
+  },
+  {
+    "id": 3,
+    "category": "Nature",
+    "question": "What is the primary role of the Amazon Rainforest for the planet?",
+    "options": ["Regulating temperature", "Producing fresh water", "Global carbon cycling", "Creating wind patterns"],
+    "answer": "Global carbon cycling"
+  },
+  {
+    "id": 4,
+    "category": "History",
+    "question": "Is the Great Wall of China visible from the moon with the naked eye?",
+    "options": ["Yes", "No", "Only during the day", "Only with a telescope"],
+    "answer": "No"
+  },
+  {
+    "id": 5,
+    "category": "Random",
+    "question": "What is a group of flamingos called?",
+    "options": ["A flock", "A herd", "A flamboyance", "A colony"],
+    "answer": "A flamboyance"
+  },
+  {
+    "id": 6,
+    "category": "Science",
+    "question": "What property of honey prevents it from spoiling?",
+    "options": ["High sugar content", "Low moisture and high acidity", "Its natural color", "Its thick viscosity"],
+    "answer": "Low moisture and high acidity"
+  },
+  {
+    "id": 7,
+    "category": "Tech",
+    "question": "Why was the QWERTY keyboard layout originally designed?",
+    "options": ["To maximize typing speed", "To be aesthetically pleasing", "To prevent mechanical jams", "To be easy to learn"],
+    "answer": "To prevent mechanical jams"
+  },
+  {
+    "id": 8,
+    "category": "Nature",
+    "question": "How many hearts does an octopus have?",
+    "options": ["One", "Two", "Three", "Four"],
+    "answer": "Three"
+  },
+  {
+    "id": 9,
+    "category": "History",
+    "question": "What was the ethnic background of Cleopatra, the last active ruler of Egypt?",
+    "options": ["Egyptian", "Roman", "Persian", "Greek"],
+    "answer": "Greek"
+  },
+  {
+    "id": 10,
+    "category": "Random",
+    "question": "What causes the Eiffel Tower to get taller in the summer?",
+    "options": ["Structural repairs", "A deliberate adjustment", "Thermal expansion", "Increased wind pressure"],
+    "answer": "Thermal expansion"
+  },
+  {
+    "id": 11,
+    "category": "Science",
+    "question": "Which of these is true about the planet Venus?",
+    "options": ["Its day is shorter than its year", "It has two moons", "It rotates faster than Earth", "Its day is longer than its year"],
+    "answer": "Its day is longer than its year"
+  },
+  {
+    "id": 12,
+    "category": "Tech",
+    "question": "What is the key difference between the Internet and the World Wide Web?",
+    "options": ["They are the same thing", "The Internet is software, the Web is hardware", "The Web is a system on top of the Internet", "The Web is older than the Internet"],
+    "answer": "The Web is a system on top of the Internet"
+  },
+  {
+    "id": 13,
+    "category": "Nature",
+    "question": "What animal's heart is roughly the size of a small car?",
+    "options": ["Elephant", "Giraffe", "Blue Whale", "Sperm Whale"],
+    "answer": "Blue Whale"
+  },
+  {
+    "id": 14,
+    "category": "History",
+    "question": "Approximately how long did the shortest war in history, the Anglo-Zanzibar War, last?",
+    "options": ["38 hours", "38 days", "38 minutes", "38 weeks"],
+    "answer": "38 minutes"
+  },
+  {
+    "id": 15,
+    "category": "Random",
+    "question": "Which of the following is botanically classified as a berry?",
+    "options": ["Strawberry", "Raspberry", "Blackberry", "Banana"],
+    "answer": "Banana"
+  }
+]

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#3A8DFF</color>
+    <color name="background">#D6E6FB</color>
+    <color name="card_background">#BCD6FD</color>
+    <color name="accent">#F9D342</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="red">#FF0000</color>
+    <color name="favorite_pink">#E91E63</color>
+    <color name="favorite_pink_light">#F8BBD0</color>
+</resources>
